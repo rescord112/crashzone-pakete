@@ -1,0 +1,53 @@
+{
+ "format": 2,
+ "version": "2026.12.28.3",
+ "datum": "28.12.2026",
+ "hinweis": "Neu: Crashzone-Launcher lädt das Spiel und hält es aktuell, Spieldateien sind geschützt. Aufstellung an HP und BR, durchsichtige Zelte, Blaulicht, Ultra-Grafik ohne manuellen Neustart. Server und alle Geräte auf dieselbe Version bringen. Testversion läuft bis 11.01.2027.",
+ "pakete": {
+  "engine": {
+   "datei": "crashzone-engine-2026.12.28.3.czp",
+   "sha256": "bb4169f45a17b157dd55c9aa42560aac7c26f2f5aa74d605f92f34587822a28d",
+   "groesse": 81737837,
+   "dateien": 7,
+   "iv": "255fcec3aeed6300bde8990483dc0846"
+  },
+  "programm": {
+   "datei": "crashzone-programm-2026.12.28.3.czp",
+   "sha256": "5a15347e0ca4e39bfcd10869427cddd52c40305250cbfab5199bee417d1b162f",
+   "groesse": 63170954,
+   "dateien": 12,
+   "iv": "ab2b51644e3d18e4f1a0df0d9802e13d"
+  },
+  "modelle": {
+   "datei": "crashzone-modelle-2026.12.28.3.czp",
+   "sha256": "5e7d581d5412e243c8e083022d074a3ad975b449973be8465ab89d08fe76746d",
+   "groesse": 4893629,
+   "dateien": 1,
+   "iv": "c1979df84a5a71041ff5901128017f5d"
+  },
+  "ton": {
+   "datei": "crashzone-ton-2026.12.28.3.czp",
+   "sha256": "e7a44ba2a2ec713f91208a5ff61a707a405bc29056c94991af4f5f029c1d9593",
+   "groesse": 12381136,
+   "dateien": 29,
+   "iv": "f2857826af8bc7add123abb0d78b911c"
+  }
+ },
+ "zusatz": {
+  "ultra": {
+   "datei": "crashzone-ultra-2026.12.28.3.czp",
+   "sha256": "476d1778317aaa32c53f3d33697831dd5e061de40d472911a82e685ee840a6ba",
+   "groesse": 79816617,
+   "dateien": 1,
+   "iv": "0004a3367c7ae66accab385ecdb9d80d"
+  }
+ },
+ "zugang": {
+  "salz": "fd218a6c675ee67c894eb3b64fdb7396",
+  "runden": 20000,
+  "faecher": [
+   "83e9f18bb2d9c2cc5109f33805ec816db215aa5198076b3f09ae1b60d32b5133da93961c9d91ee01850a8861112479179ffaefcb21178b3051b97c328f5a9b5b"
+  ],
+  "probe": "818ae29e9a902b602295c41ee5d373add68c357fcde2bd923f3bfd8f0be67f2c"
+ }
+}

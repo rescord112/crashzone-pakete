@@ -1,32 +1,32 @@
 {
  "format": 2,
- "version": "2026.12.28.3",
- "datum": "28.12.2026",
- "hinweis": "Neu: Crashzone-Launcher lädt das Spiel und hält es aktuell, Spieldateien sind geschützt. Aufstellung an HP und BR, durchsichtige Zelte, Blaulicht, Ultra-Grafik ohne manuellen Neustart. Server und alle Geräte auf dieselbe Version bringen. Testversion läuft bis 11.01.2027.",
+ "version": "2026.12.29.1",
+ "datum": "29.12.2026",
+ "hinweis": "Neu: Ultra-Grafik mit vielen feinen Fahrzeugen, Gebäuden und Umgebung, dazu ein Industriepaket (Lkw, Container, Fabrik, Baustelle). Einzelne Grafikregler und Bildrate-Anzeige. Verkehr, Feuerwehr-Sperre, Reifen. Wer Ultra schon nutzt: nach dem Update bitte noch einmal nach Updates suchen, dann kommen auch die übrigen Ultra-Teile. Server und alle Geräte auf dieselbe Version bringen. Testversion läuft bis 11.01.2027.",
  "pakete": {
   "engine": {
-   "datei": "crashzone-engine-2026.12.28.3.czp",
+   "datei": "crashzone-engine-2026.12.29.1.czp",
    "sha256": "bb4169f45a17b157dd55c9aa42560aac7c26f2f5aa74d605f92f34587822a28d",
    "groesse": 81737837,
    "dateien": 7,
    "iv": "255fcec3aeed6300bde8990483dc0846"
   },
   "programm": {
-   "datei": "crashzone-programm-2026.12.28.3.czp",
-   "sha256": "5a15347e0ca4e39bfcd10869427cddd52c40305250cbfab5199bee417d1b162f",
-   "groesse": 63170954,
+   "datei": "crashzone-programm-2026.12.29.1.czp",
+   "sha256": "7c797ab76749c7b63d27696e9ab0f29e2989aab2152ae4035cfd9eafedeb187b",
+   "groesse": 63392463,
    "dateien": 12,
-   "iv": "ab2b51644e3d18e4f1a0df0d9802e13d"
+   "iv": "7667001e7ee583715e241a655f14236a"
   },
   "modelle": {
-   "datei": "crashzone-modelle-2026.12.28.3.czp",
-   "sha256": "5e7d581d5412e243c8e083022d074a3ad975b449973be8465ab89d08fe76746d",
-   "groesse": 4893629,
+   "datei": "crashzone-modelle-2026.12.29.1.czp",
+   "sha256": "798d71360ec33d2d435e9cad265d230fe6c24110df96a98d8ff9462201a49560",
+   "groesse": 6649232,
    "dateien": 1,
-   "iv": "c1979df84a5a71041ff5901128017f5d"
+   "iv": "e38478f3e214f7d4685f923c046ac709"
   },
   "ton": {
-   "datei": "crashzone-ton-2026.12.28.3.czp",
+   "datei": "crashzone-ton-2026.12.29.1.czp",
    "sha256": "e7a44ba2a2ec713f91208a5ff61a707a405bc29056c94991af4f5f029c1d9593",
    "groesse": 12381136,
    "dateien": 29,
@@ -35,11 +35,25 @@
  },
  "zusatz": {
   "ultra": {
-   "datei": "crashzone-ultra-2026.12.28.3.czp",
-   "sha256": "476d1778317aaa32c53f3d33697831dd5e061de40d472911a82e685ee840a6ba",
-   "groesse": 79816617,
+   "datei": "crashzone-ultra-2026.12.29.1.czp",
+   "sha256": "1c1612483974a0569a62d61d0cda456cf0ce8eaa6b6fa8d0d6d37eb0f57932c9",
+   "groesse": 55345952,
    "dateien": 1,
-   "iv": "0004a3367c7ae66accab385ecdb9d80d"
+   "iv": "dc1433e6908b2053276ec213f756bcf9"
+  },
+  "ultra-2": {
+   "datei": "crashzone-ultra-2-2026.12.29.1.czp",
+   "sha256": "42a042672f53b5b46a84334470ca6ce3273d55b780c6e3c9646fa1b88c8f0cce",
+   "groesse": 48047787,
+   "dateien": 1,
+   "iv": "1a80e9fcde24cf869717f6fa361f7636"
+  },
+  "ultra-industrie": {
+   "datei": "crashzone-ultra-industrie-2026.12.29.1.czp",
+   "sha256": "17c09badea399615c08751e52fb99e450532b4a1c79d184ef7fae3e585856770",
+   "groesse": 13669683,
+   "dateien": 1,
+   "iv": "afbf1d4eebac1144c24d60b942ef40ba"
   }
  },
  "zugang": {
@@ -50,5 +64,5 @@
   ],
   "probe": "818ae29e9a902b602295c41ee5d373add68c357fcde2bd923f3bfd8f0be67f2c"
  },
- "verwaltung": "e0adb589c692eaf80d5f38818c202ad75e30245b352438b365b0e66f10f95d9b5905df5a57f87a7cc347aac5bba90da1c1c7cc55f98f56f68e0174c8d1f3e35adc353028b1cbc44c49e4233297eef9db9f2f3ba0d4967bf8c467ba3db041beaebcefa4c42e4b484fa9d7d6a1d0df851a0b15d735c11cbfb924d25339c71d7d6d763ad9d05117d04137ffeb671e711566f37dfe5432a2d1dc2fee2a1d3ccf4f37cb3b6b24dbdb48d4c6049aa434da5cc86382f6cabf45b50d7c0660acf76a6bcb4d3cde761344c103e3af677bd5d580e2b4130c50aefdf2e7c012cf43580a50c2"
+ "verwaltung": "a1e925363164e0e7fcd9f614da3b917555df5dc9681494854152d3cbc3078e1fd16eb285845681fc2e83eb65258cd0a33ec73c8a18098392711825ce9e5da5fd9b407388b316712cd0d64b330325c1f7a53b65dd529d609579b64117a02f476b0471738f849f9c8f47188ad1e79120f7e5d3e1b9dc19697aaffc6ecc9a3309553b48d00f438f700cd57e0b7881073ecf1301a9b2b35ce2a72781154a5537e1adc29bd12ae52530ed24dde069c437bfe682890fa53e8a03cca437d04cf30354512cc29efd5eca8e2d23bb45659ec7d49beb897105325eca4fe760aa8a8bff5c2d"
 }

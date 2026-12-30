@@ -1,32 +1,32 @@
 {
  "format": 2,
- "version": "2026.12.29.2",
- "datum": "29.12.2026",
- "hinweis": "Neu: Lage Werksbrand in Lollar mit Rauch und Wind, Kompass mit Maßband und Windrichtung, die Karte als Tisch mit Kante, Häuser mit Fenstern und Dächern bis zur Tischkante, Zu- und Abfahrten mit Ankunftszeit an der Tischkante, laufende Räumung von Parkplätzen in 3D, Wachen um Gießen, Marburg-Biedenkopf und Lahn-Dill berichtigt, TLF als Fahrzeugart, Zufahrten nur mit echter Straßenverbindung, ferne Häuser als Block für mehr Bildrate. Ultra: feine Unfallfahrzeuge, Zelte, Trage, Rettungsgeräte, Bestatter und THW-Fahrzeuge. Testversion läuft bis 11.01.2027.",
+ "version": "2026.12.30.1",
+ "datum": "30.12.2026",
+ "hinweis": "Neu: Fahrzeuge nach echtem Vorbild (RTW, NAW, ITW, NEF, KTW, ELW), Einsatzabschnitte und Markierungen in der Raumordnung einzeichnen, Ebenen der Karte ein- und ausblenden, Raumnamen in 3D, Straßen bis zur Tischkante, Wohn- und Betriebsgebäude unterschieden, Unterführungen mit senkrechten Wänden. Feldwege nur, wenn es nicht besser anders geht. Werksbrand: Exponierte nach Rauchkontakt werden gesichtet. Testversion läuft bis 11.01.2027.",
  "pakete": {
   "engine": {
-   "datei": "crashzone-engine-2026.12.29.2.czp",
+   "datei": "crashzone-engine-2026.12.30.1.czp",
    "sha256": "bb4169f45a17b157dd55c9aa42560aac7c26f2f5aa74d605f92f34587822a28d",
    "groesse": 81737837,
    "dateien": 7,
    "iv": "255fcec3aeed6300bde8990483dc0846"
   },
   "programm": {
-   "datei": "crashzone-programm-2026.12.29.2.czp",
-   "sha256": "b8d21f5c7776276f6476cc222e62a90a56d191167d6f41cceb7a061ca145d61b",
-   "groesse": 72459948,
+   "datei": "crashzone-programm-2026.12.30.1.czp",
+   "sha256": "0ad8362d26829afde8bd7543a9f8f11aa1ba22b818113e42282b1f2632137e76",
+   "groesse": 72905765,
    "dateien": 12,
-   "iv": "4942cd4db02efe565a04c23131afe766"
+   "iv": "b29542cae8622d048fff2bedc646b0ea"
   },
   "modelle": {
-   "datei": "crashzone-modelle-2026.12.29.2.czp",
-   "sha256": "798d71360ec33d2d435e9cad265d230fe6c24110df96a98d8ff9462201a49560",
-   "groesse": 6649232,
+   "datei": "crashzone-modelle-2026.12.30.1.czp",
+   "sha256": "42b9de7ac01103c4571ccbcbf85f739de078f84c9e182df3c9bf0fc85fd48b2b",
+   "groesse": 7273503,
    "dateien": 1,
-   "iv": "e38478f3e214f7d4685f923c046ac709"
+   "iv": "c08e64c4232df71906ebf747cd8ecbe2"
   },
   "ton": {
-   "datei": "crashzone-ton-2026.12.29.2.czp",
+   "datei": "crashzone-ton-2026.12.30.1.czp",
    "sha256": "e7a44ba2a2ec713f91208a5ff61a707a405bc29056c94991af4f5f029c1d9593",
    "groesse": 12381136,
    "dateien": 29,
@@ -35,21 +35,21 @@
  },
  "zusatz": {
   "ultra": {
-   "datei": "crashzone-ultra-2026.12.29.2.czp",
+   "datei": "crashzone-ultra-2026.12.30.1.czp",
    "sha256": "43a79052850380728664893026be4c603c61c1979cb73dccc435265e85578fa0",
    "groesse": 58090099,
    "dateien": 1,
    "iv": "5186151abae415c138fbaffabf57d71e"
   },
   "ultra-2": {
-   "datei": "crashzone-ultra-2-2026.12.29.2.czp",
-   "sha256": "42a042672f53b5b46a84334470ca6ce3273d55b780c6e3c9646fa1b88c8f0cce",
-   "groesse": 48047787,
+   "datei": "crashzone-ultra-2-2026.12.30.1.czp",
+   "sha256": "04cd952a9bb0976425cebb051b956506192af8860da97775776ed074c0401836",
+   "groesse": 50736496,
    "dateien": 1,
-   "iv": "1a80e9fcde24cf869717f6fa361f7636"
+   "iv": "2714425ac151d8ac3db824c9dd3ae05d"
   },
   "ultra-industrie": {
-   "datei": "crashzone-ultra-industrie-2026.12.29.2.czp",
+   "datei": "crashzone-ultra-industrie-2026.12.30.1.czp",
    "sha256": "0d68a05e91c684eeac78bc15871928aaa15cbdebde36f723559cfbb27c6ff6b6",
    "groesse": 26482428,
    "dateien": 1,
@@ -64,5 +64,5 @@
   ],
   "probe": "818ae29e9a902b602295c41ee5d373add68c357fcde2bd923f3bfd8f0be67f2c"
  },
- "verwaltung": "a2affbdeaf607045df627a59b2c86ee535a3d415d094b560bf15cbd48d09c79e456bcd7713a13cc7963e9ef6372e6f7263cc3679053e8ab54eb00f9111fe6a3cc86e5fb6dd1592046a0c7c5a2cd05ec9543657405002789966e5c46af5fa2b2e7486bbedf4e04b629dc22f5bc71439368b6337327a22680b864e38f2ba9622d395af18c5e413f3d1b03329e2f252e0a7b79c8447b138aebef138ed015420087ea452eda27fa87e1580c7b88be3c9276f36affb39e937d733dc4daa81aa53543803098a51bc12538d8792c81b5a5c9ee9a8595eb507b2f8f31c60c10703bdef47"
+ "verwaltung": "bfa5498cc99bbf51c0eb6a3117959e4b2a3b8f27115ad82f71c25a70514bf67100326a016d70d21b684c10aaad7645e8bd770f747e2a7b35a5d32a06f47c8f0bdd900040ec320f50aee45d29ce44418c55b9929a687e83d9f89f18b2e0a6a28cd2419b6bdd9824d15d2b71a3aae04e4ef1ff03cd38ef5fee514c1c699cf178e5fe180de88aac637d51a065f53709e0e038a88500accb57d42b56c8e448e4b1e51c785aef496186920db84d50ceeeea82ca30b35ff2858429bcaf41d1a7a071dc7e697da60c7ab633f60f3ac7ea1715fcaedfeb85905055e895046018162492ba"
 }

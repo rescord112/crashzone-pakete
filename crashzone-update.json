@@ -1,32 +1,32 @@
 {
  "format": 2,
- "version": "2026.12.31.1",
- "datum": "31.12.2026",
- "hinweis": "Neu: Rettungshubschrauber H145 mit drehenden Rotoren, Starten und Landen, sucht sich ohne festgelegten Landeplatz selbst eine freie Fläche. KdoW, NEF und weitere Wagen nach echtem Vorbild, ELW mit dunklen Scheiben. Flotten je Organisation wählbar (acht mitgelieferte Designs). Szenario-Editor in Schritten mit elf Einsatzarten und rechteckigem Kartenausschnitt. Katastrophenschutz statt Bereitschaft. Testversion läuft bis 11.01.2027.",
+ "version": "2027.01.01.1",
+ "datum": "01.01.2027",
+ "hinweis": "Neu: Karte, Lagetafel und 3D laufen bei vielen Fahrzeugen und Patienten deutlich flüssiger, Ultra und Hoch ohne Hänger bei Nacht, Regen und erstem Zoomen. Im Leistungstest neu: „Große Lage testen“. Fahrzeuge nach echtem Vorbild: GRTW, HLF, LF, DLK mit beweglicher Leiter, Wechsellader, Rüstwagen, Bahn mit Blaulicht und Wagen der Flugunfalluntersuchung, Battenberg als Flotte. Designs lassen sich vorgeben oder frei wählen. Livebild der Drohne für die Leitstelle. Keine hellen Flecken mehr vor Scheinwerfern. Testversion läuft bis 11.01.2027.",
  "pakete": {
   "engine": {
-   "datei": "crashzone-engine-2026.12.31.1.czp",
+   "datei": "crashzone-engine-2027.01.01.1.czp",
    "sha256": "bb4169f45a17b157dd55c9aa42560aac7c26f2f5aa74d605f92f34587822a28d",
    "groesse": 81737837,
    "dateien": 7,
    "iv": "255fcec3aeed6300bde8990483dc0846"
   },
   "programm": {
-   "datei": "crashzone-programm-2026.12.31.1.czp",
-   "sha256": "1ec2f0d84903f6b9938fb734ae23c5f800a13c22e65b65eafc48f7b1e6f252ba",
-   "groesse": 87266569,
+   "datei": "crashzone-programm-2027.01.01.1.czp",
+   "sha256": "d722f1db72179356493bf2f0852d14ae5992b80834c293b314c92babcb1c471b",
+   "groesse": 37813025,
    "dateien": 12,
-   "iv": "e3aaa3aa0af58cb51d453e1993d2c6d8"
+   "iv": "5b4efb2ca2240cc4ef67c4096ecb22b5"
   },
   "modelle": {
-   "datei": "crashzone-modelle-2026.12.31.1.czp",
-   "sha256": "df5e3b875c5538f540f97e48b34241326a3f1b1414de8d5b6a0b18c26820597d",
-   "groesse": 8105856,
+   "datei": "crashzone-modelle-2027.01.01.1.czp",
+   "sha256": "161eb784881527f8389b6de4cb53c0a567905bc1254b8e9c38615572333be026",
+   "groesse": 76370529,
    "dateien": 1,
-   "iv": "2097d08db10b24b1f08c936c5108e161"
+   "iv": "5e32be6cd863b6d96c1dd005570abb24"
   },
   "ton": {
-   "datei": "crashzone-ton-2026.12.31.1.czp",
+   "datei": "crashzone-ton-2027.01.01.1.czp",
    "sha256": "e7a44ba2a2ec713f91208a5ff61a707a405bc29056c94991af4f5f029c1d9593",
    "groesse": 12381136,
    "dateien": 29,
@@ -35,21 +35,21 @@
  },
  "zusatz": {
   "ultra": {
-   "datei": "crashzone-ultra-2026.12.31.1.czp",
-   "sha256": "20f8d9c7f40893d8726510a765ba2342a58f2ca6f30663792dcc7233de870d64",
-   "groesse": 58087426,
+   "datei": "crashzone-ultra-2027.01.01.1.czp",
+   "sha256": "df4b78c5f8528b88fad99fa3bed6feef15bfcc73b9642dfe1d25b67e5025dcf1",
+   "groesse": 69103949,
    "dateien": 1,
-   "iv": "6d9e01dd2812096aa113e17071c42dc0"
+   "iv": "94c633a596c2dd0be2f62199d2bb14ef"
   },
   "ultra-2": {
-   "datei": "crashzone-ultra-2-2026.12.31.1.czp",
-   "sha256": "274ced929877494edafe5a08e110e27b179ff4553c62d254addc637e0c9d0a39",
-   "groesse": 61270706,
+   "datei": "crashzone-ultra-2-2027.01.01.1.czp",
+   "sha256": "ff90a13e1e6cc8719422b4bc6ae49aba8c3409c3fa06da5031f383edec14f8ce",
+   "groesse": 67463320,
    "dateien": 1,
-   "iv": "a10c7b1132fe2e509a9e3a89c183d3ed"
+   "iv": "db4fd1b9c101748b8b636306faaa90d0"
   },
   "ultra-industrie": {
-   "datei": "crashzone-ultra-industrie-2026.12.31.1.czp",
+   "datei": "crashzone-ultra-industrie-2027.01.01.1.czp",
    "sha256": "0d68a05e91c684eeac78bc15871928aaa15cbdebde36f723559cfbb27c6ff6b6",
    "groesse": 26482428,
    "dateien": 1,
@@ -64,5 +64,5 @@
   ],
   "probe": "818ae29e9a902b602295c41ee5d373add68c357fcde2bd923f3bfd8f0be67f2c"
  },
- "verwaltung": "a54fa21a796d669e880f5ef6fd9946bb6e3f1fb0882b3ef67658f9b2ca7a17dcecfcd1be4db8b0d2db2328e52ce7d28ba47d78c1c5460145fd05882d00d6db1c5e7b0000765bb6cc1ce20b6d6cbe78c9347851a40d6b89fabddd8177cc15b5c4e2add8ee58315f898e9ce1336b7107871ec8abd71674a4ada93db539c383d8f5b0d94aed09354efb8fd099f6dfb79b37bc0784e51322611e35f20244cd083b053d0a8f71516548b9f2e542be8841aedb49085cba35d17336240ff91701e2fda3581fe2074aa7c3cbee685bde0b74acbbaccd707b3b1ebc44d2fd9077f2924a22"
+ "verwaltung": "1f7032299a4d773fb9767fbeef17dcd4d814c3107ee68236d2ffcd688f6e694b147bbbf74bf2bdec3beb3b81ee6ae63d21dd3b7d5f8f83770980e767075d3539597206dbfdce78217b0293e2bfa4965a0cd81d370a52b32d141a23efc37c0e62577039bb7bbcf71da9e6f99efc229b23bc6ee143b18ccd691406e322bb29b68295f97da4bb60bda18d4e9997abb7ae8de9d339271c3d41dc5b332fd86cd3c93d76187482c557d06d00aa8df0dd17f332fe243f4266992ed8c647598b8dc5010556c878728d9d8125d056a1bd0d8f8c52f83882ed8204ecba00190a83f785654d"
 }

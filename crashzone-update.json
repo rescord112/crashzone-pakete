@@ -1,32 +1,32 @@
 {
  "format": 2,
- "version": "2027.01.02.3",
+ "version": "2027.01.02.4",
  "datum": "02.01.2027",
- "hinweis": "Neu: Patientendatenbank, Großraumbestatter, Menschenmengen (Vorschau) mit Trägheit, die Panik breitet sich vom Herd wie eine Welle aus, ein Stau füllt breite Wege besser. Start gleich nach einem Szenariowechsel hält den Server nicht mehr an, auf großen Karten beginnt die Übung dann einige Sekunden später von selbst. Korrekturen aus den Testläufen. Testversion läuft bis 11.01.2027.",
+ "hinweis": "Neu: Streifenwagen und Leichenwagen neu geformt. Skins für jede Organisation (Hauptamt, Gelb-Orange, Katastrophenschutz, Feuerwehr), RTW, NEF, KTW, ELW und KdoW stehen in den Fahrzeugdesigns nur noch einmal. Menschenmengen machen Fahrzeugen Platz, Fahrzeuge und Menge sperren sich nicht mehr gegenseitig ein. Neue Lage: Gedränge auf einem Festival in Duisburg. Testversion läuft bis 11.01.2027.",
  "pakete": {
   "engine": {
-   "datei": "crashzone-engine-2027.01.02.3.czp",
+   "datei": "crashzone-engine-2027.01.02.4.czp",
    "sha256": "bb4169f45a17b157dd55c9aa42560aac7c26f2f5aa74d605f92f34587822a28d",
    "groesse": 81737837,
    "dateien": 7,
    "iv": "255fcec3aeed6300bde8990483dc0846"
   },
   "programm": {
-   "datei": "crashzone-programm-2027.01.02.3.czp",
-   "sha256": "f9436077a38f541a2e0ecc5d2275fe2d95730c74591d1cd7b347bf78dc437ac2",
-   "groesse": 58161927,
+   "datei": "crashzone-programm-2027.01.02.4.czp",
+   "sha256": "943ecfad29a9a56f3bdc892ffd4691b4da3411d1135fb7275c9b767e524ec0a1",
+   "groesse": 58931099,
    "dateien": 12,
-   "iv": "c67da70176ddd8bf7fbf7002f37e9caf"
+   "iv": "a5790b7911600525a9c850533ada552e"
   },
   "modelle": {
-   "datei": "crashzone-modelle-2027.01.02.3.czp",
-   "sha256": "fee044de6a8d7f458161273c2af22361aede7b01fe57b11510322fb95eb78c86",
-   "groesse": 79018695,
+   "datei": "crashzone-modelle-2027.01.02.4.czp",
+   "sha256": "80b5e104de2fa4bd46cc36eb375e2b5c03f25af604382d5d0d116f5aff1b2ecc",
+   "groesse": 88701000,
    "dateien": 1,
-   "iv": "ee05cdcedc115b6c45ecf3252820867a"
+   "iv": "56695eaf204e2c2b0956caed7bba3d2c"
   },
   "ton": {
-   "datei": "crashzone-ton-2027.01.02.3.czp",
+   "datei": "crashzone-ton-2027.01.02.4.czp",
    "sha256": "a246f6c37d6238fd3e7ab8d5189b9a0cb5871769fc2d80bca8c277f31ae19eae",
    "groesse": 13879402,
    "dateien": 31,
@@ -35,28 +35,28 @@
  },
  "zusatz": {
   "ultra": {
-   "datei": "crashzone-ultra-2027.01.02.3.czp",
-   "sha256": "450e0fd21bf1c80734943c1e01fbdb0055499ba2eec9200532a3f82a81c9f5ce",
-   "groesse": 69713101,
+   "datei": "crashzone-ultra-2027.01.02.4.czp",
+   "sha256": "b8100ddc8d81d4053d70d53e737adb716a93f213ac877b8abd0c91d9cdae768c",
+   "groesse": 69962569,
    "dateien": 1,
-   "iv": "5daea18d9f282968237e99443904586b"
+   "iv": "7e7fe8cf3fa60e5d855f9b85fc281b3a"
   },
   "ultra-2": {
-   "datei": "crashzone-ultra-2-2027.01.02.3.czp",
-   "sha256": "11e8b9d459d87c7d8b192a41dc6155f7b5687f7e174e2a9683a6a36fa857f028",
-   "groesse": 68479730,
+   "datei": "crashzone-ultra-2-2027.01.02.4.czp",
+   "sha256": "e38f23e6805c91b29203aed4eea0175b6fa6ef9b2753bc29c28c32c9db7bb5d3",
+   "groesse": 69337923,
    "dateien": 1,
-   "iv": "35adf9779c7f6eade4abca83e21f8b24"
+   "iv": "654bf547fbb1d3277a2549a6b312bcc3"
   },
   "ultra-3": {
-   "datei": "crashzone-ultra-3-2027.01.02.3.czp",
-   "sha256": "8c60be31562a1dc6ad7b5fc4febeba74f543491de1017596dfb0f169028fd4c8",
-   "groesse": 50870964,
+   "datei": "crashzone-ultra-3-2027.01.02.4.czp",
+   "sha256": "a1a9660f503df8474863d8d5d6e45ef5aa0778a6331d5c839dbccf63ec6a3e6c",
+   "groesse": 48540811,
    "dateien": 1,
-   "iv": "94e0d354fa2b5238c7254e745a2936a4"
+   "iv": "2de911dce9a99672a35370d24e82c8c4"
   },
   "ultra-industrie": {
-   "datei": "crashzone-ultra-industrie-2027.01.02.3.czp",
+   "datei": "crashzone-ultra-industrie-2027.01.02.4.czp",
    "sha256": "ad58ce33a52a6d48b7e23ae36d2a5f3a155f3c7bed3ffe9a1b97c37ee4182c8d",
    "groesse": 29350165,
    "dateien": 1,
@@ -71,5 +71,5 @@
   ],
   "probe": "818ae29e9a902b602295c41ee5d373add68c357fcde2bd923f3bfd8f0be67f2c"
  },
- "verwaltung": "ab17d16dc115b41c471169d596ff0fb409d3332af020f065bb2968463da050db218a2182ac80881a85bf918e843a5973bf44be5d524553369cf33524b46f31c15c6d61023ee7846e50de6c305b2c179258e7e225269f9f7e8c615cf46514388b575e915eaa5ba691732326a650bd417b402c5d51de126829fb29d76ef36e67d1644f5f68202080050c21e38e1b6c7bbe5be52011709f7b4a0f810e3665eda2a02bde9fe1b0a4ca0f6196ca081de41b1a28e10b052f45bd4cc948507d2bd72efb940189a948ca7a590f009acea29ad78643e40f7a454c2cbc5e7e435eaeaaae8e"
+ "verwaltung": "d9f49fabcff6cc2d0924085ad0dc3b043064eb65af1634b5f49db3dfac0fc91942950032866bfa5f7b7ddda23340e8d7c7530e71aa996b2e526843528594da52221ec4a051a4e9b3935c05a96a521135956ea61838078c6a0753a1c798191b89e640902c2a0786fd9173849fb95a4aec8288f8f868bfdef16c3006c4beeca21b779fcab82ac9d6ce7309f37ffa1478d646f0e9d952a61a29126f4eebb915f8e99c58124ea2e2eeec8f034475b7869b07651630c36b76ac7b16f95ed8f508c00d289bef72b08d4122a8b35d73cea30a98a578eb04326f5a74050892208a8afe8a"
 }

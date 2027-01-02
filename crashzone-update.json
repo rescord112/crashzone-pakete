@@ -1,32 +1,32 @@
 {
  "format": 2,
- "version": "2027.01.02.2",
+ "version": "2027.01.02.3",
  "datum": "02.01.2027",
- "hinweis": "Neu: Übung beenden mit Auswertungsseite. Nach einem Absturz des Servers oder WLAN-Ausfall sind alle nach wenigen Sekunden wieder in ihrer Rolle, die Übung steht dann auf Pause. Freie Fahrzeuge machen an Engstellen Platz. Vorschau: Menschenmengen unter ‚Eingreifen‘. Realistischere Zeiten an der Klinik und beim Katastrophenschutz. Töne aus der richtigen Richtung, ferne 3D-Teile sparsamer. Viele neue Fahrzeuge nach echtem Vorbild (ITW, TLF, GW San, GKW, GruKW, Lautsprecherkraftwagen, Radlader, Tieflader, Abrollbehälter, Streifenwagen, Großraumbestatter, Leichenwagen, Drohne, Boote). Testversion läuft bis 11.01.2027.",
+ "hinweis": "Neu: Patientendatenbank, Großraumbestatter, Menschenmengen (Vorschau) mit Trägheit, die Panik breitet sich vom Herd wie eine Welle aus, ein Stau füllt breite Wege besser. Start gleich nach einem Szenariowechsel hält den Server nicht mehr an, auf großen Karten beginnt die Übung dann einige Sekunden später von selbst. Korrekturen aus den Testläufen. Testversion läuft bis 11.01.2027.",
  "pakete": {
   "engine": {
-   "datei": "crashzone-engine-2027.01.02.2.czp",
+   "datei": "crashzone-engine-2027.01.02.3.czp",
    "sha256": "bb4169f45a17b157dd55c9aa42560aac7c26f2f5aa74d605f92f34587822a28d",
    "groesse": 81737837,
    "dateien": 7,
    "iv": "255fcec3aeed6300bde8990483dc0846"
   },
   "programm": {
-   "datei": "crashzone-programm-2027.01.02.2.czp",
-   "sha256": "0065d0c1ec9ac59cf6f870419e4e9921267776890ca5906debfd286345d502af",
-   "groesse": 57996967,
+   "datei": "crashzone-programm-2027.01.02.3.czp",
+   "sha256": "f9436077a38f541a2e0ecc5d2275fe2d95730c74591d1cd7b347bf78dc437ac2",
+   "groesse": 58161927,
    "dateien": 12,
-   "iv": "69e7910589b7ee0bea7314e4f8285572"
+   "iv": "c67da70176ddd8bf7fbf7002f37e9caf"
   },
   "modelle": {
-   "datei": "crashzone-modelle-2027.01.02.2.czp",
+   "datei": "crashzone-modelle-2027.01.02.3.czp",
    "sha256": "fee044de6a8d7f458161273c2af22361aede7b01fe57b11510322fb95eb78c86",
    "groesse": 79018695,
    "dateien": 1,
    "iv": "ee05cdcedc115b6c45ecf3252820867a"
   },
   "ton": {
-   "datei": "crashzone-ton-2027.01.02.2.czp",
+   "datei": "crashzone-ton-2027.01.02.3.czp",
    "sha256": "a246f6c37d6238fd3e7ab8d5189b9a0cb5871769fc2d80bca8c277f31ae19eae",
    "groesse": 13879402,
    "dateien": 31,
@@ -35,28 +35,28 @@
  },
  "zusatz": {
   "ultra": {
-   "datei": "crashzone-ultra-2027.01.02.2.czp",
+   "datei": "crashzone-ultra-2027.01.02.3.czp",
    "sha256": "450e0fd21bf1c80734943c1e01fbdb0055499ba2eec9200532a3f82a81c9f5ce",
    "groesse": 69713101,
    "dateien": 1,
    "iv": "5daea18d9f282968237e99443904586b"
   },
   "ultra-2": {
-   "datei": "crashzone-ultra-2-2027.01.02.2.czp",
+   "datei": "crashzone-ultra-2-2027.01.02.3.czp",
    "sha256": "11e8b9d459d87c7d8b192a41dc6155f7b5687f7e174e2a9683a6a36fa857f028",
    "groesse": 68479730,
    "dateien": 1,
    "iv": "35adf9779c7f6eade4abca83e21f8b24"
   },
   "ultra-3": {
-   "datei": "crashzone-ultra-3-2027.01.02.2.czp",
+   "datei": "crashzone-ultra-3-2027.01.02.3.czp",
    "sha256": "8c60be31562a1dc6ad7b5fc4febeba74f543491de1017596dfb0f169028fd4c8",
    "groesse": 50870964,
    "dateien": 1,
    "iv": "94e0d354fa2b5238c7254e745a2936a4"
   },
   "ultra-industrie": {
-   "datei": "crashzone-ultra-industrie-2027.01.02.2.czp",
+   "datei": "crashzone-ultra-industrie-2027.01.02.3.czp",
    "sha256": "ad58ce33a52a6d48b7e23ae36d2a5f3a155f3c7bed3ffe9a1b97c37ee4182c8d",
    "groesse": 29350165,
    "dateien": 1,
@@ -71,5 +71,5 @@
   ],
   "probe": "818ae29e9a902b602295c41ee5d373add68c357fcde2bd923f3bfd8f0be67f2c"
  },
- "verwaltung": "84bf792e612401d1e6fef9bed69a49586ebc89711ff5decb78e02af572e71129788f668366f5f2b1d231d84b9ac7a1ed795b6352e991b6d2a2fce2aaf0c24e4d653c163796070bdf5f683150d4ef03341bf04d93d2a002c4a8317dd26dd99b137d68a30347b79f9f22b7b47dab567d1ed134102d9cb69f19ecb07c2953e43ee96bb0f971e49734459d702c9e6497d4ec87eaeecbd14aacefddbb6ea60d65d0649e5c3f648df7fd353b6f64d95911d04a77ea8e58254dd7bd42cc3c6effd3499b8dee1a0126ba37740263b4d4d30195eb2fa67572915b9a1173932e73fd8bd233"
+ "verwaltung": "ab17d16dc115b41c471169d596ff0fb409d3332af020f065bb2968463da050db218a2182ac80881a85bf918e843a5973bf44be5d524553369cf33524b46f31c15c6d61023ee7846e50de6c305b2c179258e7e225269f9f7e8c615cf46514388b575e915eaa5ba691732326a650bd417b402c5d51de126829fb29d76ef36e67d1644f5f68202080050c21e38e1b6c7bbe5be52011709f7b4a0f810e3665eda2a02bde9fe1b0a4ca0f6196ca081de41b1a28e10b052f45bd4cc948507d2bd72efb940189a948ca7a590f009acea29ad78643e40f7a454c2cbc5e7e435eaeaaae8e"
 }
